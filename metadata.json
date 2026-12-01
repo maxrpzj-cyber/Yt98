@@ -1,0 +1,8 @@
+{
+  "name": "نگاه‌نگار — خلاصه‌ساز و تحلیلگر هوشمند یوتیوب",
+  "description": "درک عمیق محتوای ویدیوهای یوتیوب، ترجمه و تحلیل همزمان و تولید گزارش جامع به زبان فارسی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
